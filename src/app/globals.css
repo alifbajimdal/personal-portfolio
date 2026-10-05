@@ -130,7 +130,7 @@
   --secondary-foreground: #FFFFFF;
   --muted: #FFFFFF;
   --muted-foreground: #64748B;
-  --accent: ##0F172A;
+  --accent: #0F172A;
   --accent-foreground: #F8FAFC;
   --destructive: oklch(0.704 0.191 22.216);
   --border: oklch(1 0 0 / 10%);
@@ -160,5 +160,8 @@
   }
   html {
     @apply font-sans scroll-smooth;
+  }
+  section[id] {
+    scroll-margin-top: 7rem;
   }
 }

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
-import NavigationBar from "@/components/navigation-bar";
 
 const jakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -17,7 +16,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en">
       <body className={`${jakartaSans.className} h-full antialiased`}>
-        <NavigationBar/>
         <main>{children}</main>
       </body>
     </html>
