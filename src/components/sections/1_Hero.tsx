@@ -1,39 +1,79 @@
 import Image from "next/image";
-import NextImage from './../../../public/next.svg';
+import Link from "next/link";
 import NavigationBar from "../navigation-bar";
+import WhatsappLogo from "@public/whatsapp-logo.svg";
+import GithubLogo from "@public/github-logo.svg";
+import LinkedinLogo from "@public/linkedin-logo.svg";
+import InstagramLogo from "@public/instagram-logo.svg";
+import EmailLogo from "@public/email-logo.svg";
+import { Button } from "../ui/button";
+
+const socmedItems = [
+  {
+    icons: WhatsappLogo,
+    tooltip: "WhatsApp",
+    url: "https://wa.me/+6287785338563",
+  },
+  {
+    icons: LinkedinLogo,
+    tooltip: "LinkedIn",
+    url: "https://linkedin.com/farras-alif-daffa",
+  },
+  {
+    icons: EmailLogo,
+    tooltip: "Gmail",
+    url: "mailto:farras.alifdaffa@gmail.com",
+  },
+  {
+    icons: GithubLogo,
+    tooltip: "GitHub",
+    url: "https://github.com/alifbajimdal",
+  },
+  {
+    icons: InstagramLogo,
+    tooltip: "Instagram",
+    url: "https://instagram.com/faros.adf",
+  },
+];
 
 export default function HeroSection() {
   return (
-    <section 
-      id="hero"
-      className="relative flex flex-col-reverse lg:flex-row lg:items-center w-full h-dvh"
-    >
-      <div className="space-y-12">
+    <section id="hero" className="relative h-dvh px-12 py-24 overflow-hidden">
+      <div className="space-y-12 relative lg:left-72 right-0 h-full flex flex-col justify-between">
         <div className="flex gap-4">
-          LOGO
+          {socmedItems.map((item, index) => (
+            <Link key={index} href={item.url}>
+              <Image
+                src={item.icons}
+                alt={`icon-${index}`}
+                width={24}
+                height={24}
+              />
+            </Link>
+          ))}
         </div>
+
         <div className="space-y-8">
           <div className="space-y-4">
-            <h1 className="text-heading-1">
-              Heading One
-            </h1>
-            <h3 className="text-heading-3">
-              Sub-Heading 
-            </h3>
+            <h1 className="text-heading-1">Heading One</h1>
+            <h3 className="text-heading-3">Sub-Heading</h3>
           </div>
 
           <p className="text-body-semibold">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt ut laboriosam odio?
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt ut
+            laboriosam odio?
           </p>
+
+          <Button 
+            variant={'outline'}
+            className='text-secondary px-6 py-4'
+          >
+            View My CV
+          </Button>
         </div>
+        <div />
       </div>
-
-      <Image
-        src={NextImage}
-        alt="placeholder image"
-      />
-
-      <NavigationBar/>
+      <NavigationBar />
     </section>
-  )
+  );
 }

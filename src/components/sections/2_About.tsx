@@ -1,7 +1,30 @@
+import { AboutParagraph } from "@/lib/text-content";
+import Highlight from "../highlight-text";
+import Image from "next/image";
+import DalangImage from "@public/assets/nombor_satu_england.jpg"
+import { SectionWrapper } from "../section-wrapper";
+
 export default function AboutSection() {
   return (
-    <section className="h-dvh w-full">
-      abc
-    </section>
+    <SectionWrapper divClassName="flex-col-reverse! lg:flex-row!">
+      <div className="flex-2 space-y-8">
+        <h3 className="text-heading-3">
+          Translating <Highlight>design systems</Highlight> into thoughtful, <Highlight>functional interfaces</Highlight>.
+        </h3>
+        {AboutParagraph.map((text, index) => (
+          <p key={index} className="text-muted-foreground">
+            {text}
+          </p>
+        ))}
+      </div>
+      <div className="relative w-full lg:flex-1 max-w-75 lg:max-w-none aspect-square overflow-hidden shrink-0">
+        <Image
+          src={DalangImage}
+          alt="Dalang Placeholder"
+          fill
+          className="border rounded-full object-cover"
+        />
+      </div>
+    </SectionWrapper>
   )
 }
