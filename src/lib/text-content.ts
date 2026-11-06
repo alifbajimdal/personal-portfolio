@@ -1,0 +1,119 @@
+import { Education, Experience, Project } from "./data-types";
+import DalangImage from '@public/assets/nombor_satu_england.jpg'
+
+export const AboutParagraph = [
+  `
+    I'm a frontend developer focused on turning designs into responsive and intuitive
+    web experiences. I pay close attention to the details that shape an interface, from
+    visual hierarchy, spacing, and interactions to responsiveness, performance, 
+    and how components work together.
+  `,
+  `
+    I value clear communication and collaboration throughout the development process. I believe
+    good results come from sharing ideas, taking responsibility for the work, and solving
+    problems together. As I continue growing as a developer, I'm deepening my knowledge of
+    React and modern web development while expanding my understanding of areas such as SEO and
+    other technologies across the web ecosystem.
+  `
+];
+
+export const ExperienceItems: Experience[] = [
+  {
+    logo_src: '',
+    company_name: 'PT Ranajaya Citaprasada Thani Indonesia',
+    position: 'Front-End Web Developer',
+    place: 'Malang, Indonesia',
+    start_date: 'February 2025',
+    end_date: 'Present',
+    description: 'Developed and maintained web applications across multiple business projects.',
+    additional_desc: [
+      'Dashboard interfaces',
+      'CRUD workflows',
+      'Reusable UI components',
+      'Forms & validation',
+      'REST API integration',
+      'Authenticaton & navigation',
+    ],
+    tech_stack: [
+      'TS',
+      'React',
+      'Next'
+    ]
+  }
+]
+
+export const ProjectItems: Project[] = [
+  {
+    project_name: 'GrabPay EDC Dashboard',
+    image_src: DalangImage,
+    summary: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
+    description: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
+    tech_stack: [
+      'React', 'Next'
+    ],
+    github_link: 'https://github.com/icnmalang/grabpay-edc',
+    project_url: 'https://edc.grabpay.id/'
+  },
+  {
+    project_name: 'Goumroh Dashboard',
+    image_src: DalangImage,
+    summary: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
+    description: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
+    tech_stack: [
+      'React', 'Vite'
+    ],
+    github_link: 'https://github.com/icnmalangorg/goumroh',
+    project_url: 'https://goumroh.id/'
+  },
+  {
+    project_name: 'Data Center Specialists Indonesia Landing Page',
+    image_src: DalangImage,
+    summary: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
+    description: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
+    tech_stack: [
+      'React', 'Next'
+    ],
+    github_link: 'https://github.com/icnmalangorg/dcsi-landing',
+    project_url: 'https://edc.grabpay.id/'
+  },
+  {
+    project_name: 'Data Center Specialists Indonesia Landing Page',
+    image_src: DalangImage,
+    summary: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
+    description: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
+    tech_stack: [
+      'React', 'Next'
+    ],
+    github_link: 'https://github.com/icnmalangorg/dcsi-landing',
+    project_url: 'https://edc.grabpay.id/'
+  },
+  {
+    project_name: 'Data Center Specialists Indonesia Landing Page',
+    image_src: DalangImage,
+    summary: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
+    description: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
+    tech_stack: [
+      'React', 'Next'
+    ],
+    github_link: 'https://github.com/icnmalangorg/dcsi-landing',
+    project_url: 'https://edc.grabpay.id/'
+  },
+]
+
+export const EducationItems: Education[] = [
+  {
+    title: 'Bachelor of Mathematics',
+    institution: 'Universitas Negeri Malang',
+    logo_src: '',
+    start_date: 'August 2021',
+    end_date: 'January 2025',
+    grade: '3.66 / 4.00',
+  },
+  {
+    title: 'Web Development & UI UX Design (MBKM)',
+    institution: 'PT Mitra Talenta Grup (Celerates)',
+    logo_src: '',
+    start_date: 'February 2024',
+    end_date: 'June 2024',
+  },
+]
