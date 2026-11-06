@@ -12,7 +12,7 @@ export const SectionWrapper = ({
   return (
     <section className="flex justify-center px-8 py-24">
       <div className={`
-        flex flex-col w-full max-w-7xl gap-12 items-center
+        flex flex-col w-full max-w-6xl gap-12 items-center
         ${divClassName}
       `}>
         {children}
