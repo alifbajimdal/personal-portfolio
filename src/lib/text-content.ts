@@ -1,5 +1,6 @@
 import { Education, Experience, Project } from "./data-types";
 import DalangImage from '@public/assets/nombor_satu_england.jpg'
+import { techFinder } from "./tech-record";
 
 export const AboutParagraph = [
   `
@@ -35,9 +36,14 @@ export const ExperienceItems: Experience[] = [
       'Authenticaton & navigation',
     ],
     tech_stack: [
-      'TS',
-      'React',
-      'Next'
+      techFinder('TypeScript'),
+      techFinder('React'),
+      techFinder('NextJS'),
+      techFinder('Vite'),
+      techFinder('Tailwind CSS'),
+      techFinder('Figma'),
+      techFinder('Tanstack'),
+      techFinder('Axios'),
     ]
   }
 ]
@@ -49,7 +55,10 @@ export const ProjectItems: Project[] = [
     summary: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
     description: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
     tech_stack: [
-      'React', 'Next'
+      techFinder('React'),
+      techFinder('NextJS'),
+      techFinder('Tanstack'),
+      techFinder('Axios'),
     ],
     github_link: 'https://github.com/icnmalang/grabpay-edc',
     project_url: 'https://edc.grabpay.id/'
@@ -60,7 +69,10 @@ export const ProjectItems: Project[] = [
     summary: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
     description: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
     tech_stack: [
-      'React', 'Vite'
+      techFinder('React'),
+      techFinder('Vite'),
+      techFinder('Tanstack'),
+      techFinder('Axios'),
     ],
     github_link: 'https://github.com/icnmalangorg/goumroh',
     project_url: 'https://goumroh.id/'
@@ -71,29 +83,35 @@ export const ProjectItems: Project[] = [
     summary: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
     description: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
     tech_stack: [
-      'React', 'Next'
+      techFinder('React'),
+      techFinder('NextJS'),
+      techFinder('Tailwind CSS')
     ],
     github_link: 'https://github.com/icnmalangorg/dcsi-landing',
     project_url: 'https://edc.grabpay.id/'
   },
   {
-    project_name: 'Data Center Specialists Indonesia Landing Page',
+    project_name: 'Koperasi Perikanan Mina Jaya Dashboard',
     image_src: DalangImage,
     summary: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
     description: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
     tech_stack: [
-      'React', 'Next'
+      techFinder('React'),
+      techFinder('Vite'),
+      techFinder('Axios'),
     ],
     github_link: 'https://github.com/icnmalangorg/dcsi-landing',
     project_url: 'https://edc.grabpay.id/'
   },
   {
-    project_name: 'Data Center Specialists Indonesia Landing Page',
+    project_name: 'VecSys Dashboard',
     image_src: DalangImage,
     summary: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
     description: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
     tech_stack: [
-      'React', 'Next'
+      techFinder('React'),
+      techFinder('NextJS'),
+      techFinder('Axios'),
     ],
     github_link: 'https://github.com/icnmalangorg/dcsi-landing',
     project_url: 'https://edc.grabpay.id/'

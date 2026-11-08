@@ -38,6 +38,6 @@ const tech = [
 
 type TechName = (typeof tech)[number]['name']
 
-export function techFinder (techName: TechName): TechType | undefined {
-  return tech.find((item) => item.name === techName)
+export function techFinder (techName: TechName): TechType {
+  return tech.find((item) => item.name === techName)!
 }
