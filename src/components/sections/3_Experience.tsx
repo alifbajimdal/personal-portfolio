@@ -1,6 +1,7 @@
 import { ExperienceItems } from "@/lib/text-content";
 import Image from "next/image";
 import { SectionWrapper } from "../section-wrapper";
+import { TechBadge } from "../tech-badge";
 
 export const ExperienceSection = () => {
   return (
@@ -21,22 +22,22 @@ export const ExperienceSection = () => {
             </span>
 
             <div className="space-y-6 w-full">
-              <div className="flex justify-between gap-8">
+              <div className="flex flex-col md:flex-row justify-between gap-4">
                 <span>
                   <h4 className="text-body-semibold">{exp.company_name}</h4>
                   <span>{exp.position}</span>
                 </span>
 
-                <span className="text-end">
+                <span className="md:text-end">
                   <p>{exp.place}</p>
                   <p>{exp.start_date} - {exp.end_date}</p>
                 </span>
               </div>
 
-              <div className="flex gap-6 justify-between">
+              <div className="flex flex-col-reverse md:flex-row gap-6 justify-between">
                 <div className="text-muted-foreground space-y-4">
                   <p>{exp.description}</p>
-                  <ol className="list-disc grid grid-cols-2 ml-8">
+                  <ol className="list-disc grid grid-cols-1 lg:grid-cols-2 ml-8">
                     {exp.additional_desc.map((item, index) => (
                       <li key={index}>
                         {item}
@@ -45,15 +46,16 @@ export const ExperienceSection = () => {
                   </ol>
                 </div>
 
-                <div className="space-y-2">
-                  <p>Tech Stack:</p>
-                  <div className="flex gap-2">
-                    {exp.tech_stack.map((tech) => (
-                      <span key={tech}>
-                        {tech}
-                      </span>
-                    ))}
-                  </div>
+                <div className="flex flex-wrap md:justify-end gap-2 md:max-w-xs h-fit">
+                  {exp.tech_stack.map((tech) => {
+                    if (tech?.icons) return (
+                      <TechBadge
+                        key={tech?.name}
+                        icons={tech?.icons}
+                        name={tech?.name ?? ''}
+                      />
+                    )}
+                  )}
                 </div>
               </div>
             </div>

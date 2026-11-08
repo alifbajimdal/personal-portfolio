@@ -1,7 +1,8 @@
+import GithubIcon from '@public/github-logo.svg'
 import { Project } from "@/lib/data-types";
 import { Card, CardContent } from "./ui/card";
 import { Button } from "./ui/button";
-import { ArrowUpRightIcon, GitCompareArrows } from "lucide-react";
+import { ArrowUpRightIcon, DotIcon } from "lucide-react";
 
 export const ProjectCard = ({ key, data }: { key: number; data: Project }) => {
   return (
@@ -12,11 +13,30 @@ export const ProjectCard = ({ key, data }: { key: number; data: Project }) => {
         </h4>
         <p className="text-muted-foreground">{data.description}</p>
         <div className="flex gap-2 justify-between items-center">
-          <span>{data.tech_stack}</span>
+          <div className='flex gap-1 text-muted-foreground text-small'>
+            {data.tech_stack.map((tech, index) => (
+              <span key={index} className='flex gap-1 items-center'>
+                <p>
+                {tech.name}
+                </p>
+                {index + 1 !== data.tech_stack.length && (
+                  <DotIcon/>
+                )}
+              </span>
+            ))}
+          </div>
           <span>
             <a href={data.github_link}>
               <Button variant={'ghost'}>
-                <GitCompareArrows />
+                <span
+                  className="block size-5 transition-colors bg-muted-foreground"
+                  style={{
+                    maskImage: `url(${GithubIcon.src})`,
+                    maskRepeat: "no-repeat",
+                    maskPosition: "center",
+                    maskSize: "contain",
+                  }}
+                />
               </Button>
             </a>
             <a href={data.project_url}>
