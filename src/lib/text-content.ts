@@ -1,6 +1,7 @@
 import { Education, Experience, Project } from "./data-types";
 import DalangImage from '@public/assets/nombor_satu_england.jpg'
 import { techFinder } from "./tech-record";
+import { LogoCelerates, LogoRanajaya, LogoUM } from "./institution-icons";
 
 export const AboutParagraph = [
   `
@@ -20,7 +21,7 @@ export const AboutParagraph = [
 
 export const ExperienceItems: Experience[] = [
   {
-    logo_src: '',
+    logo_src: LogoRanajaya,
     company_name: 'PT Ranajaya Citaprasada Thani Indonesia',
     position: 'Front-End Web Developer',
     place: 'Malang, Indonesia',
@@ -59,6 +60,7 @@ export const ProjectItems: Project[] = [
       techFinder('NextJS'),
       techFinder('Tanstack'),
       techFinder('Axios'),
+      techFinder('Tailwind CSS'),
     ],
     github_link: 'https://github.com/icnmalang/grabpay-edc',
     project_url: 'https://edc.grabpay.id/'
@@ -73,6 +75,7 @@ export const ProjectItems: Project[] = [
       techFinder('Vite'),
       techFinder('Tanstack'),
       techFinder('Axios'),
+      techFinder('Tailwind CSS'),
     ],
     github_link: 'https://github.com/icnmalangorg/goumroh',
     project_url: 'https://goumroh.id/'
@@ -99,6 +102,7 @@ export const ProjectItems: Project[] = [
       techFinder('React'),
       techFinder('Vite'),
       techFinder('Axios'),
+      techFinder('Tailwind CSS'),
     ],
     github_link: 'https://github.com/icnmalangorg/dcsi-landing',
     project_url: 'https://edc.grabpay.id/'
@@ -112,6 +116,7 @@ export const ProjectItems: Project[] = [
       techFinder('React'),
       techFinder('NextJS'),
       techFinder('Axios'),
+      techFinder('Tailwind CSS'),
     ],
     github_link: 'https://github.com/icnmalangorg/dcsi-landing',
     project_url: 'https://edc.grabpay.id/'
@@ -122,7 +127,7 @@ export const EducationItems: Education[] = [
   {
     title: 'Bachelor of Mathematics',
     institution: 'Universitas Negeri Malang',
-    logo_src: '',
+    logo_src: LogoUM,
     start_date: 'August 2021',
     end_date: 'January 2025',
     grade: '3.66 / 4.00',
@@ -130,7 +135,7 @@ export const EducationItems: Education[] = [
   {
     title: 'Web Development & UI UX Design (MBKM)',
     institution: 'PT Mitra Talenta Grup (Celerates)',
-    logo_src: '',
+    logo_src: LogoCelerates,
     start_date: 'February 2024',
     end_date: 'June 2024',
   },

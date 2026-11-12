@@ -30,7 +30,7 @@ export type Project = {
 export type Education = {
   title: string,
   institution: string,
-  logo_src: string,
+  logo_src: StaticImageData | string,
   start_date: string,
   end_date: string,
   grade?: string,
