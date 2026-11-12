@@ -5,7 +5,7 @@ import { TechBadge } from "../tech-badge";
 
 export const ExperienceSection = () => {
   return (
-    <SectionWrapper>
+    <SectionWrapper sectionId="experience">
       <h2 className="text-heading-2 text-secondary text-center">Experience</h2>
 
       <div className="w-full max-w-7xl space-y-6">
@@ -17,7 +17,6 @@ export const ExperienceSection = () => {
                 alt={`logo_company_${index}`}
                 width={50}
                 height={50}
-                className="border border-red"
               />
             </span>
 

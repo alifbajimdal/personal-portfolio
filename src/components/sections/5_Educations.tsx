@@ -4,7 +4,7 @@ import Image from "next/image"
 
 export const EducationSection = () => {
   return (
-    <SectionWrapper divClassName="md:flex-row! justify-around">
+    <SectionWrapper divClassName="md:flex-row! justify-around" sectionId="education">
       <h2 className="text-heading-2 text-secondary text-center">
         Education
       </h2>
@@ -18,7 +18,7 @@ export const EducationSection = () => {
                 alt={`logo_edu_${index}`}
                 width={50}
                 height={50}
-                className="border rounded-full object-cover"
+                className="object-cover"
               />
             </span>
 

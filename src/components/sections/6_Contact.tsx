@@ -3,7 +3,7 @@ import { Button } from "../ui/button"
 
 export const ContactSection = () => {
   return (
-    <SectionWrapper divClassName="gap-6!">
+    <SectionWrapper divClassName="gap-6!" sectionId="contact">
       <h2 className="text-heading-2 text-secondary text-center">
         Get In Touch
       </h2>

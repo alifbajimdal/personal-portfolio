@@ -10,7 +10,7 @@ export const ProjectSection = () => {
   const anotherProj = ProjectItems.slice(3);
 
   return (
-    <SectionWrapper>
+    <SectionWrapper sectionId="project">
       <h2 className="text-heading-2 text-secondary text-center">
         Selected Project
       </h2>

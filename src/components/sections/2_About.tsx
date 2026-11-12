@@ -6,7 +6,7 @@ import { SectionWrapper } from "../section-wrapper";
 
 export default function AboutSection() {
   return (
-    <SectionWrapper divClassName="flex-col-reverse! lg:flex-row!">
+    <SectionWrapper divClassName="flex-col-reverse! lg:flex-row!" sectionId="about">
       <div className="flex-2 space-y-8">
         <h3 className="text-heading-3">
           Translating <Highlight>design systems</Highlight> into thoughtful, <Highlight>functional interfaces</Highlight>.

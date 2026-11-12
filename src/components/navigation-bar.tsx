@@ -6,25 +6,7 @@ import { Separator } from "./ui/separator";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { cn } from "cn";
-
-const navItems = [
-  {
-    label: "About",
-    url: "/",
-  },
-  {
-    label: "Experience",
-    url: "/",
-  },
-  {
-    label: "Projects",
-    url: "/",
-  },
-  {
-    label: "Contact",
-    url: "/",
-  },
-];
+import { navItems } from "@/lib/navigation-data";
 
 const NavigationBar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -68,8 +50,10 @@ const NavigationBar = () => {
     <div className={cn("flex justify-center inset-x-0 z-50",
       isScrolled ? "fixed top-4" : "absolute bottom-12"
     )}>
-      <Card className="flex-row items-center justify-center gap-6 w-fit px-6 py-3">
-        <HomeIcon />
+      <Card className="flex-row items-center justify-center gap-6 w-fit px-6 py-3 shadow-lg">
+        <Link href="#hero">
+          <HomeIcon />
+        </Link>
         <Separator orientation="vertical" />
         <div className="flex gap-6">
           {navItems.map((item) => (
