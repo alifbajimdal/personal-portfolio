@@ -21,11 +21,11 @@ export const SelectedProjectMapper = ({ project }: Props) => {
         <div
           key={index}
           className={`
-            relative flex w-full items-center justify-between
-            ${evenIndex(index) ? "flex-row-reverse" : "flex-row"}
+            relative flex flex-col w-full items-center justify-between gap-4
+            ${evenIndex(index) ? "lg:flex-row-reverse" : "lg:flex-row"}
           `}
         >
-          <div className="relative max-w-2xl w-2xl flex-none aspect-5/3 overflow-hidden">
+          <div className="relative max-w-2xl w-full lg:w-2xl flex-none aspect-5/3 overflow-hidden">
             <Image
               src={proj.image_src}
               alt={`project_${index + 1}`}
@@ -36,8 +36,8 @@ export const SelectedProjectMapper = ({ project }: Props) => {
 
           <div
             className={`
-              md:absolute flex flex-col gap-6 max-w-xl z-10
-              ${evenIndex(index) ? "md:left-0 items-start text-start" : "md:right-0 items-end text-end"}
+              lg:absolute flex flex-col gap-4 lg:gap-6 max-w-xl z-10 items-center text-center
+              ${evenIndex(index) ? "lg:left-0 lg:items-start lg:text-start" : "lg:right-0 lg:items-end lg:text-end"}
             `}
           >
             <h3 className="text-heading-3 text-secondary max-w-md">
@@ -48,16 +48,18 @@ export const SelectedProjectMapper = ({ project }: Props) => {
                 {proj.summary}
               </CardContent>
             </Card>
-            <div className="flex gap-6">
+            <div className="flex gap-4">
               {proj.tech_stack.map((tech) => (
-                <span key={tech.name}>
-                  <Image
-                    src={tech.icons}
-                    alt={`tech_project_${tech.name}`}
-                    width={24}
-                    height={24}
-                  />
-                </span>
+                <Card key={tech.name} className="py-2! shadow-sm">
+                  <CardContent className="px-2!">
+                    <Image
+                      src={tech.icons}
+                      alt={`tech_project_${tech.name}`}
+                      width={24}
+                      height={24}
+                    />
+                  </CardContent>
+                </Card>
               ))}
             </div>
             <div className="flex gap-2">
