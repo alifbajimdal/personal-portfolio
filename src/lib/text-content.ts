@@ -2,6 +2,7 @@ import { Education, Experience, Project } from "./data-types";
 import DalangImage from '@public/assets/nombor_satu_england.jpg'
 import { techFinder } from "./tech-record";
 import { LogoCelerates, LogoRanajaya, LogoUM } from "./institution-icons";
+import { EmailLogo, GithubLogo, InstagramLogo, LinkedinLogo, WhatsappLogo } from "./socmed-icons";
 
 export const AboutParagraph = [
   `
@@ -139,4 +140,37 @@ export const EducationItems: Education[] = [
     start_date: 'February 2024',
     end_date: 'June 2024',
   },
-]
+];
+
+export const SocmedItems = [
+  {
+    icons: WhatsappLogo,
+    tooltip: "WhatsApp",
+    account_id: "+62 877 8533 8563",
+    url: "https://wa.me/+6287785338563",
+  },
+  {
+    icons: LinkedinLogo,
+    tooltip: "LinkedIn",
+    account_id: "Farras Alif Daffa\'",
+    url: "https://linkedin.com/farras-alif-daffa",
+  },
+  {
+    icons: EmailLogo,
+    tooltip: "Gmail",
+    account_id: "Farras Alif Daffa\'",
+    url: "mailto:farras.alifdaffa@gmail.com",
+  },
+  {
+    icons: GithubLogo,
+    tooltip: "GitHub",
+    account_id: "alifbajimdal",
+    url: "https://github.com/alifbajimdal",
+  },
+  {
+    icons: InstagramLogo,
+    tooltip: "Instagram",
+    account_id: "@faros.adf",
+    url: "https://instagram.com/faros.adf",
+  },
+];

@@ -1,48 +1,16 @@
 import Link from "next/link";
 import NavigationBar from "../navigation-bar";
-import WhatsappLogo from "@public/whatsapp-logo.svg";
-import GithubLogo from "@public/github-logo.svg";
-import LinkedinLogo from "@public/linkedin-logo.svg";
-import InstagramLogo from "@public/instagram-logo.svg";
-import EmailLogo from "@public/email-logo.svg";
 import { Button } from "../ui/button";
 import Highlight from "../highlight-text";
 import { FileTextIcon } from "lucide-react";
-
-const socmedItems = [
-  {
-    icons: WhatsappLogo,
-    tooltip: "WhatsApp",
-    url: "https://wa.me/+6287785338563",
-  },
-  {
-    icons: LinkedinLogo,
-    tooltip: "LinkedIn",
-    url: "https://linkedin.com/farras-alif-daffa",
-  },
-  {
-    icons: EmailLogo,
-    tooltip: "Gmail",
-    url: "mailto:farras.alifdaffa@gmail.com",
-  },
-  {
-    icons: GithubLogo,
-    tooltip: "GitHub",
-    url: "https://github.com/alifbajimdal",
-  },
-  {
-    icons: InstagramLogo,
-    tooltip: "Instagram",
-    url: "https://instagram.com/faros.adf",
-  },
-];
+import { SocmedItems } from "@/lib/text-content";
 
 export default function HeroSection() {
   return (
     <section id="hero" className="relative h-dvh px-12 py-24 overflow-hidden">
       <div className="space-y-12 relative lg:left-72 right-0 h-full flex flex-col justify-between">
         <div className="flex gap-6">
-          {socmedItems.map((item, index) => (
+          {SocmedItems.map((item, index) => (
             <Link key={index} href={item.url}>
               <span
                 className="block size-6 transition-colors bg-black hover:bg-secondary"
