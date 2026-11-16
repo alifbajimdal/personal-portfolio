@@ -4,25 +4,29 @@ import { Button } from "../ui/button";
 import Highlight from "../highlight-text";
 import { FileTextIcon } from "lucide-react";
 import { SocmedItems } from "@/lib/text-content";
+import { DarkModeButton } from "../dark-mode-button";
 
-export default function HeroSection() {
+export default function HeroSection() { 
   return (
     <section id="hero" className="relative h-dvh px-12 py-24 overflow-hidden">
-      <div className="space-y-12 relative lg:left-72 right-0 h-full flex flex-col justify-between">
-        <div className="flex gap-6">
-          {SocmedItems.map((item, index) => (
-            <Link key={index} href={item.url}>
-              <span
-                className="block size-6 transition-colors bg-black hover:bg-secondary"
-                style={{
-                  maskImage: `url(${item.icons.src})`,
-                  maskRepeat: 'no-repeat',
-                  maskPosition: 'center',
-                  maskSize: 'contain',
-                }}
-              />
-            </Link>
-          ))}
+      <div className="space-y-12 relative lg:ml-72 right-0 h-full flex flex-col justify-between">
+        <div className="flex gap-12 items-center justify-between">
+          <div className="flex gap-6 items-center">
+            {SocmedItems.map((item, index) => (
+              <Link key={index} href={item.url}>
+                <span
+                  className="block size-6 transition-colors bg-foreground hover:bg-secondary"
+                  style={{
+                    maskImage: `url(${item.icons.src})`,
+                    maskRepeat: 'no-repeat',
+                    maskPosition: 'center',
+                    maskSize: 'contain',
+                  }}
+                />
+              </Link>
+            ))}
+          </div>
+          <DarkModeButton/>
         </div>
 
         <div className="space-y-8">
@@ -40,7 +44,7 @@ export default function HeroSection() {
 
           <Button 
             variant={'outline'}
-            className='text-secondary px-6 py-4 hover:bg-secondary hover:text-background'
+            className='text-secondary px-6 py-4 hover:bg-secondary dark:hover:bg-secondary/70'
           >
             <FileTextIcon/> View My CV
           </Button>

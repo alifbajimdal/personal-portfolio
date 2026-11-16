@@ -50,7 +50,7 @@ const NavigationBar = () => {
     <div className={cn("flex justify-center inset-x-0 z-50",
       isScrolled ? "fixed top-4" : "absolute bottom-12"
     )}>
-      <Card className="flex-row items-center justify-center gap-6 w-fit px-6 py-3 shadow-lg">
+      <Card className="flex-row items-center justify-center gap-6 w-fit px-6 py-3 shadow-lg dark:shadow-secondary dark:shadow-lg/25">
         <Link href="#hero">
           <HomeIcon />
         </Link>

@@ -64,7 +64,7 @@ export const SelectedProjectMapper = ({ project }: Props) => {
             </div>
             <div className="flex gap-2">
               <a href={proj.github_link}>
-                <Button variant={"outline"}>
+                <Button variant={"outline"} className="dark:hover:*:bg-foreground">
                   <span
                     className="block size-5 transition-colors bg-secondary"
                     style={{
