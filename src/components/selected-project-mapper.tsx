@@ -1,9 +1,9 @@
-import GithubIcon from "@public/github-logo.svg";
 import Image from "next/image";
 import { ArrowUpRightIcon } from "lucide-react";
 import { Card, CardContent } from "./ui/card";
 import { Project } from "@/lib/data-types";
 import { Button } from "./ui/button";
+import { AppTooltip } from "./app-tooltip";
 
 interface Props {
   project: Project[];
@@ -44,8 +44,12 @@ export const SelectedProjectMapper = ({ project }: Props) => {
               {proj.project_name}
             </h3>
             <Card className="shadow-md">
-              <CardContent className="text-muted-foreground">
-                {proj.summary}
+              <CardContent className="text-muted-foreground space-y-4">
+                {proj.summary.map((desc, i) => (
+                  <p key={i}>
+                    {desc}
+                  </p>
+                ))}
               </CardContent>
             </Card>
             <div className="flex gap-4">
@@ -62,28 +66,17 @@ export const SelectedProjectMapper = ({ project }: Props) => {
                 </Card>
               ))}
             </div>
-            <div className="flex gap-2">
-              <a href={proj.github_link}>
-                <Button variant={"outline"} className="dark:hover:*:bg-foreground">
-                  <span
-                    className="block size-5 transition-colors bg-secondary"
-                    style={{
-                      maskImage: `url(${GithubIcon.src})`,
-                      maskRepeat: "no-repeat",
-                      maskPosition: "center",
-                      maskSize: "contain",
-                    }}
-                  />
+            <AppTooltip tip="This project URL is currently unavailable" isDisabled={!!proj.project_url}>
+              <a
+                target="_blank"
+                rel="noopener noreferrer" 
+                href={proj.project_url || undefined}
+              >
+                <Button variant={"outline"} disabled={!proj.project_url}>
+                  Go to website <ArrowUpRightIcon />
                 </Button>
               </a>
-              {proj.project_url && (
-                <a href={proj.project_url}>
-                  <Button variant={"outline"}>
-                    Go to website <ArrowUpRightIcon />
-                  </Button>
-                </a>
-              )}
-            </div>
+            </AppTooltip>
           </div>
         </div>
       ))}

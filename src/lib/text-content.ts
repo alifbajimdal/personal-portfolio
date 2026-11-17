@@ -3,6 +3,7 @@ import DalangImage from '@public/assets/nombor_satu_england.jpg'
 import { techFinder } from "./tech-record";
 import { LogoCelerates, LogoRanajaya, LogoUM } from "./institution-icons";
 import { EmailLogo, GithubLogo, InstagramLogo, LinkedinLogo, WhatsappLogo } from "./socmed-icons";
+import { mailtoURL } from "./email-template";
 
 export const AboutParagraph = [
   `
@@ -54,8 +55,10 @@ export const ProjectItems: Project[] = [
   {
     project_name: 'GrabPay EDC Dashboard',
     image_src: DalangImage,
-    summary: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
-    description: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
+    summary: [
+      'A web-based dashboard for managing EDC product sales, merchant information, and transaction activities.',
+      'I contributed to the ongoing development by implementing product and merchant management features, as well as role-based access for Super Admin, Admin, and Merchant accounts.'
+    ],
     tech_stack: [
       techFinder('React'),
       techFinder('NextJS'),
@@ -63,14 +66,15 @@ export const ProjectItems: Project[] = [
       techFinder('Axios'),
       techFinder('Tailwind CSS'),
     ],
-    github_link: 'https://github.com/icnmalang/grabpay-edc',
     project_url: 'https://edc.grabpay.id/'
   },
   {
     project_name: 'Goumroh Dashboard',
     image_src: DalangImage,
-    summary: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
-    description: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
+    summary: [
+      'A web-based Hajj and Umrah booking platform that allows customers to explore travel packages, place bookings, and track their orders, while providing agents with tools to manage bookings and verify transactions.',
+      'I contributed to the project from its initial setup, developing the dashboard layout and implementing key features including package management, booking tracking, authentication, and invoice generation.'
+    ],
     tech_stack: [
       techFinder('React'),
       techFinder('Vite'),
@@ -78,49 +82,49 @@ export const ProjectItems: Project[] = [
       techFinder('Axios'),
       techFinder('Tailwind CSS'),
     ],
-    github_link: 'https://github.com/icnmalangorg/goumroh',
     project_url: 'https://goumroh.id/'
-  },
-  {
-    project_name: 'Data Center Specialists Indonesia Landing Page',
-    image_src: DalangImage,
-    summary: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
-    description: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
-    tech_stack: [
-      techFinder('React'),
-      techFinder('NextJS'),
-      techFinder('Tailwind CSS')
-    ],
-    github_link: 'https://github.com/icnmalangorg/dcsi-landing',
-    project_url: 'https://edc.grabpay.id/'
   },
   {
     project_name: 'Koperasi Perikanan Mina Jaya Dashboard',
     image_src: DalangImage,
-    summary: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
-    description: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
+    summary: [
+      'An internal management dashboard designed to streamline cooperative operations, including member records, savings, product management, and transactions.',
+      'I contributed to the dashboard development by implementing the application layout, data tables for member and product management, authentication, and password recovery features.'
+    ],
     tech_stack: [
       techFinder('React'),
       techFinder('Vite'),
       techFinder('Axios'),
       techFinder('Tailwind CSS'),
     ],
-    github_link: 'https://github.com/icnmalangorg/dcsi-landing',
-    project_url: 'https://edc.grabpay.id/'
+  },
+  {
+    project_name: 'Data Center Specialists Indonesia Landing Page',
+    image_src: DalangImage,
+    summary: [
+      'A corporate landing page for a data center cleaning service provider in Indonesia, designed to showcase its services and provide essential company information.',
+      'I contributed to the initial UI design in Figma and front-end development, particularly the Our Services section, smooth parallax effects, and responsive layouts.'
+    ],
+    tech_stack: [
+      techFinder('React'),
+      techFinder('NextJS'),
+      techFinder('Tailwind CSS')
+    ],
   },
   {
     project_name: 'VecSys Dashboard',
     image_src: DalangImage,
-    summary: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
-    description: `Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur unde, non recusandae quia distinctio ad maxime provident blanditiis, odio atque libero perferendis doloribus neque?`,
+    summary: [
+      'A web-based management platform for a national mathematics competition, supporting participant registration, competition categories, payment records, and exercises.',
+      'I contributed by implementing participant registration forms with region-based selection.'
+    ],
     tech_stack: [
       techFinder('React'),
       techFinder('NextJS'),
       techFinder('Axios'),
       techFinder('Tailwind CSS'),
     ],
-    github_link: 'https://github.com/icnmalangorg/dcsi-landing',
-    project_url: 'https://edc.grabpay.id/'
+    project_url: 'https://vecsys.vercel.app/',
   },
 ]
 
@@ -145,31 +149,31 @@ export const EducationItems: Education[] = [
 export const SocmedItems = [
   {
     icons: WhatsappLogo,
-    tooltip: "WhatsApp",
+    socmed_name: "WhatsApp",
     account_id: "+62 877 8533 8563",
     url: "https://wa.me/+6287785338563",
   },
   {
     icons: LinkedinLogo,
-    tooltip: "LinkedIn",
+    socmed_name: "LinkedIn",
     account_id: "Farras Alif Daffa\'",
     url: "https://linkedin.com/farras-alif-daffa",
   },
   {
     icons: EmailLogo,
-    tooltip: "Gmail",
+    socmed_name: "Gmail",
     account_id: "Farras Alif Daffa\'",
-    url: "mailto:farras.alifdaffa@gmail.com",
+    url: mailtoURL,
   },
   {
     icons: GithubLogo,
-    tooltip: "GitHub",
+    socmed_name: "GitHub",
     account_id: "alifbajimdal",
     url: "https://github.com/alifbajimdal",
   },
   {
     icons: InstagramLogo,
-    tooltip: "Instagram",
+    socmed_name: "Instagram",
     account_id: "@faros.adf",
     url: "https://instagram.com/faros.adf",
   },

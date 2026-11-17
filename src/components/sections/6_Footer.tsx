@@ -2,6 +2,7 @@ import { DotIcon } from "lucide-react";
 import { SectionWrapper } from "../section-wrapper";
 import { SocmedItems } from "@/lib/text-content";
 import { Button } from "../ui/button";
+import { mailtoURL } from "@/lib/email-template";
 
 export const AppFooter = () => {
   return (
@@ -14,20 +15,27 @@ export const AppFooter = () => {
           I&apos;m open to discussing frontend development opportunities and
           interesting projects.
         </p>
-        <Button
-          variant={"outline"}
-          className="px-8 py-5 hover:bg-secondary dark:hover:bg-secondary/70 hover:text-background text-body-semibold text-secondary"
-        >
-          Send me an email
-        </Button>
+        <a href={mailtoURL}>
+          <Button
+            variant={"outline"}
+            className="px-8 py-5 hover:bg-secondary dark:hover:bg-secondary/90 hover:text-background text-body-semibold text-secondary"
+          >
+            Send me an email
+          </Button>
+        </a>
 
         <ol className="flex gap-2 py-6">
-          {SocmedItems.map((item) => (
+          {SocmedItems.filter((item) => item.socmed_name !== 'Gmail').map((item) => (
             <li
-              key={item.tooltip}
+              key={item.socmed_name}
               className="border rounded-full p-2 border-input"
             >
-              <a href={item.url} className="flex gap-2">
+              <a 
+                target="_blank"
+                rel="noopener noreferrer"
+                href={item.url} 
+                className="flex gap-2"
+              >
                 <span
                   className="block size-6 transition-colors bg-foreground hover:bg-secondary"
                   style={{
@@ -50,7 +58,13 @@ export const AppFooter = () => {
           <div className="flex gap-1 items-center">
             <h6>Built using React and NextJS</h6>
             <DotIcon />
-            <a href="">See this repository</a>
+            <a
+              target="_blank"
+              rel="noopener noreferrer" 
+              href="https://github.com/alifbajimdal/website-portfolio"
+            >
+              See this repository
+            </a>
           </div>
         </div>
       </div>

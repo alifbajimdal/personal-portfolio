@@ -20,10 +20,8 @@ export type Experience = {
 export type Project = {
   project_name: string,
   image_src: StaticImageData | string,
-  summary: string,
-  description: string,
+  summary: string[],
   tech_stack: TechType[],
-  github_link: string,
   project_url?: string,
 }
 

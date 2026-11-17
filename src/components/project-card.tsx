@@ -1,17 +1,23 @@
-import GithubIcon from '@public/github-logo.svg'
 import { Project } from "@/lib/data-types";
 import { Card, CardContent } from "./ui/card";
 import { Button } from "./ui/button";
 import { ArrowUpRightIcon, DotIcon } from "lucide-react";
+import { AppTooltip } from "./app-tooltip";
 
 export const ProjectCard = ({ data }: { data: Project }) => {
   return (
     <Card className="max-w-md shadow-md">
-      <CardContent className="space-y-4">
+      <CardContent className="flex flex-col gap-4 justify-between h-full">
         <h4 className="text-body-semibold text-secondary">
           {data.project_name}
         </h4>
-        <p className="text-muted-foreground">{data.description}</p>
+        <div className="text-muted-foreground space-y-4">
+          {data.summary.map((desc, i) => (
+            <p key={i}>
+              {desc}
+            </p>
+          ))}
+        </div>
         <div className="flex gap-2 justify-between items-center">
           <div className='flex flex-wrap gap-1 text-muted-foreground text-small'>
             {data.tech_stack.map((tech, index) => (
@@ -25,26 +31,18 @@ export const ProjectCard = ({ data }: { data: Project }) => {
               </span>
             ))}
           </div>
-          <span className='flex gap-1 w-fit'>
-            <a href={data.github_link}>
-              <Button variant={'ghost'}>
-                <span
-                  className="block size-5 transition-colors bg-muted-foreground"
-                  style={{
-                    maskImage: `url(${GithubIcon.src})`,
-                    maskRepeat: "no-repeat",
-                    maskPosition: "center",
-                    maskSize: "contain",
-                  }}
-                />
-              </Button>
-            </a>
-            <a href={data.project_url}>
-              <Button variant={'ghost'}>
+          <AppTooltip tip="This project URL is currently unavailable" isDisabled={!!data.project_url}>
+            <a
+              target="_blank"
+              rel="nooopener noreferrer" 
+              href={data.project_url} 
+              className="text-secondary"
+            >
+              <Button variant={'ghost'} disabled={!data.project_url}>
                 <ArrowUpRightIcon />
               </Button>
             </a>
-          </span>
+          </AppTooltip>
         </div>
       </CardContent>
     </Card>
