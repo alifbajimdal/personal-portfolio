@@ -1,7 +1,5 @@
 import { ProjectItems } from "@/lib/text-content";
 import { SectionWrapper } from "../section-wrapper";
-
-import { Button } from "../ui/button";
 import { ProjectCard } from "../project-card";
 import { SelectedProjectMapper } from "../selected-project-mapper";
 
@@ -26,9 +24,9 @@ export const ProjectSection = () => {
             <ProjectCard key={index} data={proj} />
           ))}
         </div>
-        <Button variant={"outline"} className="px-8 py-4">
+        {/* <Button variant={"outline"} className="px-8 py-4">
           See more projects
-        </Button>
+        </Button> */}
       </div>
     </SectionWrapper>
   );
