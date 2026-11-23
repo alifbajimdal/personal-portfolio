@@ -11,7 +11,7 @@ export type Experience = {
   position: string,
   place: string,
   start_date: string,
-  end_date: string,
+  end_date: string | null,
   description: string,
   additional_desc: string[],
   tech_stack: TechType[],

@@ -2,6 +2,7 @@ import { ExperienceItems } from "@/lib/text-content";
 import Image from "next/image";
 import { SectionWrapper } from "../section-wrapper";
 import { TechBadge } from "../tech-badge";
+import { formatDate } from "@/lib/format-date";
 
 export const ExperienceSection = () => {
   return (
@@ -29,7 +30,7 @@ export const ExperienceSection = () => {
 
                 <span className="md:text-end">
                   <p>{exp.place}</p>
-                  <p>{exp.start_date} - {exp.end_date}</p>
+                  <p>{formatDate(exp.start_date)} - {exp.end_date ? formatDate(exp.end_date) : 'Present'}</p>
                 </span>
               </div>
 
