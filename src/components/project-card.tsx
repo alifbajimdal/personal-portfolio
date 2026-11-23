@@ -36,7 +36,7 @@ export const ProjectCard = ({ data }: { data: Project }) => {
               target="_blank"
               rel="nooopener noreferrer" 
               href={data.project_url} 
-              className="text-secondary"
+              className="text-secondary bg-transparent"
             >
               <Button variant={'ghost'} disabled={!data.project_url}>
                 <ArrowUpRightIcon />

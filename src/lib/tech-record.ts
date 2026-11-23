@@ -1,7 +1,7 @@
 import { TechType } from "./data-types";
-import{ AxiosIcon, FigmaIcon, NextIcon, ReactIcon, TailwindIcon, TanstackIcon, TypescriptIcon, ViteIcon } from "./tech-icons";
+import{ AxiosIcon, FigmaIcon, NextIcon, ReactIcon, TailwindIcon, TanstackIcon, TypescriptIcon, ViteIcon } from "./icons_import/tech-icons";
 
-const tech = [
+export const techList = [
   {
     icons: TypescriptIcon,
     name: 'TypeScript',
@@ -36,8 +36,8 @@ const tech = [
   },
 ] as const satisfies readonly TechType[]
 
-type TechName = (typeof tech)[number]['name']
+type TechName = (typeof techList)[number]['name']
 
 export function techFinder (techName: TechName): TechType {
-  return tech.find((item) => item.name === techName)!
+  return techList.find((item) => item.name === techName)!
 }

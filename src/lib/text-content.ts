@@ -1,8 +1,8 @@
 import { Education, Experience, Project } from "./data-types";
 import DalangImage from '@public/assets/nombor_satu_england.jpg'
 import { techFinder } from "./tech-record";
-import { LogoCelerates, LogoRanajaya, LogoUM } from "./institution-icons";
-import { EmailLogo, GithubLogo, InstagramLogo, LinkedinLogo, WhatsappLogo } from "./socmed-icons";
+import { LogoCelerates, LogoRanajaya, LogoUM } from "./icons_import/institution-icons";
+import { EmailLogo, GithubLogo, InstagramLogo, LinkedinLogo, WhatsappLogo } from "./icons_import/socmed-icons";
 import { mailtoURL } from "./email-template";
 
 export const AboutParagraph = [
@@ -27,8 +27,8 @@ export const ExperienceItems: Experience[] = [
     company_name: 'PT Ranajaya Citaprasada Thani Indonesia',
     position: 'Front-End Web Developer',
     place: 'Malang, Indonesia',
-    start_date: 'February 2025',
-    end_date: 'Present',
+    start_date: '2025-02',
+    end_date: null,
     description: 'Developed and maintained web applications across multiple business projects.',
     additional_desc: [
       'Dashboard interfaces',
@@ -95,6 +95,7 @@ export const ProjectItems: Project[] = [
       techFinder('React'),
       techFinder('Vite'),
       techFinder('Axios'),
+      techFinder('Tanstack'),
       techFinder('Tailwind CSS'),
     ],
   },

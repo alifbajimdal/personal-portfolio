@@ -71,6 +71,7 @@ export const SelectedProjectMapper = ({ project }: Props) => {
                 target="_blank"
                 rel="noopener noreferrer" 
                 href={proj.project_url || undefined}
+                className="bg-transparent"
               >
                 <Button variant={"outline"} disabled={!proj.project_url}>
                   Go to website <ArrowUpRightIcon />

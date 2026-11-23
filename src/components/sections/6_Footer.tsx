@@ -9,7 +9,7 @@ export const AppFooter = () => {
     <footer className="px-6 py-2">
       <SectionWrapper sectionClassName="py-4!" divClassName="gap-6!" sectionId="contact">
         <h2 className="text-heading-2 text-secondary text-center">
-          Get In Touch
+          Get in Touch
         </h2>
         <p className="text-body-semibold text-center max-w-lg">
           I&apos;m open to discussing frontend development opportunities and
