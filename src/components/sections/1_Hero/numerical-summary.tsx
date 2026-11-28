@@ -1,6 +1,6 @@
 // import { ExperienceItems } from "@/lib/text-content";
 import { ExperienceItems, ProjectItems } from "@/lib/text-content";
-import { Separator } from "./ui/separator";
+import { Separator } from "../../ui/separator";
 import { techList } from "@/lib/tech-record";
 import { formatMinimumYears, getTotalExpMonths } from "@/lib/format-date";
 

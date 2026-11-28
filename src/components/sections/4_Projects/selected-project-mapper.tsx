@@ -1,9 +1,9 @@
 import Image from "next/image";
 import { ArrowUpRightIcon } from "lucide-react";
-import { Card, CardContent } from "./ui/card";
+import { Card, CardContent } from "../../ui/card";
 import { Project } from "@/lib/data-types";
-import { Button } from "./ui/button";
-import { AppTooltip } from "./app-tooltip";
+import { Button } from "../../ui/button";
+import { AppTooltip } from "../../common/app-tooltip";
 
 interface Props {
   project: Project[];

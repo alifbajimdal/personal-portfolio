@@ -1,8 +1,8 @@
 import { AboutParagraph } from "@/lib/text-content";
-import Highlight from "../highlight-text";
+import Highlight from "../common/highlight-text";
 import Image from "next/image";
 import DalangImage from "@public/assets/nombor_satu_england.jpg"
-import { SectionWrapper } from "../section-wrapper";
+import { SectionWrapper } from "../common/section-wrapper";
 
 export default function AboutSection() {
   return (

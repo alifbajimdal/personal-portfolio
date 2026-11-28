@@ -1,7 +1,7 @@
 import { ExperienceItems } from "@/lib/text-content";
 import Image from "next/image";
-import { SectionWrapper } from "../section-wrapper";
-import { TechBadge } from "../tech-badge";
+import { SectionWrapper } from "../common/section-wrapper";
+import { TechBadge } from "../common/tech-badge";
 import { formatDate } from "@/lib/format-date";
 
 export const ExperienceSection = () => {
@@ -23,12 +23,12 @@ export const ExperienceSection = () => {
 
             <div className="space-y-6 w-full">
               <div className="flex flex-col md:flex-row justify-between gap-4">
-                <span>
+                <span className="space-y-1">
                   <h4 className="text-body-semibold">{exp.company_name}</h4>
                   <span>{exp.position}</span>
                 </span>
 
-                <span className="md:text-end">
+                <span className="md:text-end space-y-1">
                   <p>{exp.place}</p>
                   <p>{formatDate(exp.start_date)} - {exp.end_date ? formatDate(exp.end_date) : 'Present'}</p>
                 </span>

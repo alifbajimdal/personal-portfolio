@@ -1,8 +1,8 @@
 import { Project } from "@/lib/data-types";
-import { Card, CardContent } from "./ui/card";
-import { Button } from "./ui/button";
+import { Card, CardContent } from "../../ui/card";
+import { Button } from "../../ui/button";
 import { ArrowUpRightIcon, DotIcon } from "lucide-react";
-import { AppTooltip } from "./app-tooltip";
+import { AppTooltip } from "../../common/app-tooltip";
 
 export const ProjectCard = ({ data }: { data: Project }) => {
   return (

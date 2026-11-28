@@ -1,5 +1,5 @@
 import { EducationItems } from "@/lib/text-content"
-import { SectionWrapper } from "../section-wrapper"
+import { SectionWrapper } from "../common/section-wrapper"
 import Image from "next/image"
 
 export const EducationSection = () => {

@@ -1,5 +1,5 @@
 import { ReactElement } from "react"
-import { Tooltip, TooltipContent, TooltipTrigger } from "./ui/tooltip"
+import { Tooltip, TooltipContent, TooltipTrigger } from "../ui/tooltip"
 
 interface Props {
   children: ReactElement;
