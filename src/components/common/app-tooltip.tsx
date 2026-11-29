@@ -4,7 +4,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "../ui/tooltip"
 interface Props {
   children: ReactElement;
   tip: string;
-  isDisabled: boolean
+  isDisabled?: boolean
 }
 
 export const AppTooltip = ({children, tip, isDisabled}: Props) => {

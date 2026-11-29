@@ -11,7 +11,7 @@ export const EducationSection = () => {
 
       <div className="space-y-12">
         {EducationItems.map((edu, index) => (
-          <div key={index} className="flex gap-6">
+          <div key={index} className="grid grid-cols-[1fr_4fr] gap-4">
             <span>
               <Image
                 src={edu.logo_src}
