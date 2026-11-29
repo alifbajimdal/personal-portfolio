@@ -1,7 +1,7 @@
 import { ProjectItems } from "@/lib/text-content";
-import { SectionWrapper } from "../section-wrapper";
-import { ProjectCard } from "../project-card";
-import { SelectedProjectMapper } from "../selected-project-mapper";
+import { SectionWrapper } from "../common/section-wrapper";
+import { ProjectCard } from "./4_Projects/project-card";
+import { SelectedProjectMapper } from "./4_Projects/selected-project-mapper";
 
 export const ProjectSection = () => {
   const selectedProj = ProjectItems.slice(0, 3);

@@ -1,5 +1,5 @@
 import { DotIcon } from "lucide-react";
-import { SectionWrapper } from "../section-wrapper";
+import { SectionWrapper } from "../common/section-wrapper";
 import { SocmedItems } from "@/lib/text-content";
 import { Button } from "../ui/button";
 import { mailtoURL } from "@/lib/email-template";

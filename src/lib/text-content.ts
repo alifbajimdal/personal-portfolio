@@ -158,7 +158,7 @@ export const SocmedItems = [
     icons: LinkedinLogo,
     socmed_name: "LinkedIn",
     account_id: "Farras Alif Daffa\'",
-    url: "https://linkedin.com/farras-alif-daffa",
+    url: "https://www.linkedin.com/in/farras-alif-daffa-42577a248",
   },
   {
     icons: EmailLogo,

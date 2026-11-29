@@ -26,7 +26,7 @@ export default function LocalClock() {
   }, []);
 
   return (
-    <div className="flex items-center gap-0.5 text-small">
+    <div className="flex items-center gap-0.5 text-small justify-center">
       <span className="bg-emerald-500 size-1.5 rounded-full" />
 
       <div className="flex gap-2 items-baseline pl-3.5">

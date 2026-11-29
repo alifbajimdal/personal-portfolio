@@ -1,9 +1,9 @@
 import Image from "next/image";
 import { ArrowUpRightIcon } from "lucide-react";
-import { Card, CardContent } from "./ui/card";
+import { Card, CardContent } from "../../ui/card";
 import { Project } from "@/lib/data-types";
-import { Button } from "./ui/button";
-import { AppTooltip } from "./app-tooltip";
+import { Button } from "../../ui/button";
+import { AppTooltip } from "../../common/app-tooltip";
 
 interface Props {
   project: Project[];
@@ -54,16 +54,18 @@ export const SelectedProjectMapper = ({ project }: Props) => {
             </Card>
             <div className="flex gap-4">
               {proj.tech_stack.map((tech) => (
-                <Card key={tech.name} className="py-2! shadow-sm">
-                  <CardContent className="px-2!">
-                    <Image
-                      src={tech.icons}
-                      alt={`tech_project_${tech.name}`}
-                      width={24}
-                      height={24}
-                    />
-                  </CardContent>
-                </Card>
+                <AppTooltip key={tech.name} tip={tech.name}>
+                  <Card className="py-2! shadow-sm">
+                    <CardContent className="px-2!">
+                      <Image
+                        src={tech.icons}
+                        alt={`tech_project_${tech.name}`}
+                        width={24}
+                        height={24}
+                        />
+                    </CardContent>
+                  </Card>
+                </AppTooltip>
               ))}
             </div>
             <AppTooltip tip="This project URL is currently unavailable" isDisabled={!!proj.project_url}>

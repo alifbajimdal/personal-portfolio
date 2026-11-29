@@ -1,5 +1,9 @@
 export const navItems = [
   {
+    label: "Home",
+    url: "#hero",
+  },
+  {
     label: "About",
     url: "#about",
   },
