@@ -6,28 +6,28 @@
 
 @theme inline {
   /* TYPOGRAPHY */
-  --text-heading-1: 56px;
-  --text-heading-1--line-height: 64px;
+  --text-heading-1: var(--heading-1-size);
+  --text-heading-1--line-height: var(--heading-1-line-height);
   --text-heading-1--font-weight: 700;
 
-  --text-heading-2: 40px;
-  --text-heading-2--line-height: 48px;
+  --text-heading-2: var(--heading-2-size);
+  --text-heading-2--line-height: var(--heading-2-line-height);
   --text-heading-2--font-weight: 700;
   
-  --text-heading-3: 24px;
-  --text-heading-3--line-height: 32px;
+  --text-heading-3: var(--heading-3-size);
+  --text-heading-3--line-height: var(--heading-3-line-height);
   --text-heading-3--font-weight: 700;
 
-  --text-body-semibold: 16px;
-  --text-body-semibold--line-height: 28px;
+  --text-body-semibold: var(--body-size);
+  --text-body-semibold--line-height: var(--body-line-height);
   --text-body-semibold--font-weight: 600;
 
-  --text-body: 16px;
-  --text-body--line-height: 26px;
+  --text-body: var(--body-size);
+  --text-body--line-height: var(--body-line-height);
   --text-body--font-weight: 400;
 
-  --text-small: 12px;
-  --text-small--line-height: 20px;
+  --text-small: var(--small-size);
+  --text-small--line-height: var(--small-line-height);
   --text-small--font-weight: 500;
 
   /* Colors & Radius */
@@ -75,6 +75,23 @@
 }
 
 :root {
+  /* TYPOGRAPHY */
+  --heading-1-size: 40px;
+  --heading-1-line-height: 48px;
+
+  --heading-2-size: 32px;
+  --heading-2-line-height: 40px;
+
+  --heading-3-size: 20px;
+  --heading-3-line-height: 28px;
+
+  --body-size: 14px;
+  --body-line-height: 22px;
+
+  --small-size: 10px;
+  --small-line-height: 18px;
+
+  /* COLORS */
   --background: #F8FAFC;
   --foreground: #0F172A;
   --card: #FFFFFF;
@@ -151,12 +168,52 @@
   --sidebar-ring: oklch(0.556 0 0);
 }
 
+@media (min-width: 640px) {
+  :root {
+    /* TYPOGRAPHY */
+    --heading-1-size: 48px;
+    --heading-1-line-height: 56px;
+  
+    --heading-2-size: 36px;
+    --heading-2-line-height: 44px;
+  
+    --heading-3-size: 24px;
+    --heading-3-line-height: 32px;
+  
+    --body-size: 16px;
+    --body-line-height: 24px;
+  
+    --small-size: 12px;
+    --small-line-height: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    /* TYPOGRAPHY */
+    --heading-1-size: 56px;
+    --heading-1-line-height: 64px;
+  
+    --heading-2-size: 40px;
+    --heading-2-line-height: 48px;
+  
+    --heading-3-size: 24px;
+    --heading-3-line-height: 32px;
+  
+    --body-size: 16px;
+    --body-line-height: 24px;
+  
+    --small-size: 12px;
+    --small-line-height: 20px;
+  }
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground text-body;
   }
   html {
     @apply font-sans scroll-smooth;

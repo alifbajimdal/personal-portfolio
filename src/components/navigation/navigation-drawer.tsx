@@ -27,26 +27,29 @@ export const NavigationDrawer = () => {
   const anchorRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    scrollEffect(setIsScrolled, { type: 'drawer', anchorRef })
-  }, [])
+    scrollEffect(setIsScrolled, { type: "drawer", anchorRef });
+  }, []);
 
   useEffect(() => {
-    sectionEffect(setActiveSection)
-  }, [])
+    sectionEffect(setActiveSection);
+  }, []);
 
   return (
     <Drawer swipeDirection="right">
-      <div ref={anchorRef} className="sm:hidden h-10 w-10 shrink-0">
+      <div
+        ref={anchorRef}
+        className="flex items-center sm:hidden h-10 w-10 shrink-0"
+      >
         <DrawerTrigger
           render={
-            <Button 
+            <Button
               variant={"outline"}
               className={cn(
-                'inline-flex sm:hidden',
+                "inline-flex sm:hidden gap-3 transition-all duration-600 ease-in-out",
                 isScrolled && [
-                  'fixed z-30 top-4 right-0 rounded-r-none border-r-0 pl-3 pr-4 shadow-md/20 shadow-secondary',
-                  'animate-in fade-in slide-in-from-right-4 duration-500' 
-                ]
+                  "fixed z-30 top-4 right-0 rounded-r-none border-r-0 pl-3 pr-4 shadow-md/20 shadow-secondary",
+                  "animate-in fade-in slide-in-from-right-4",
+                ],
               )}
             >
               <MenuIcon />
@@ -95,7 +98,7 @@ export const NavigationDrawer = () => {
             <ThemeSwitcher />
           </div>
 
-          <Separator/>
+          <Separator />
           <LocalClock />
         </DrawerFooter>
       </DrawerContent>

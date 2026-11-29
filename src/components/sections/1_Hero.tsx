@@ -1,13 +1,15 @@
 import Link from "next/link";
-import NavigationBar from "../navigation-bar";
+import NavigationBar from "../navigation/navigation-bar";
 import { Button } from "../ui/button";
-import Highlight from "../highlight-text";
+import Highlight from "../common/highlight-text";
 import { FileTextIcon } from "lucide-react";
 import { SocmedItems } from "@/lib/text-content";
 import { DarkModeButton } from "../dark-mode-button";
-import LocalClock from "../local-clock";
+import LocalClock from "./1_Hero/local-clock";
 import { ThemeSwitcher } from "../theme-switcher";
-import { NumericalSummary } from "../numerical-summary";
+import { NumericalSummary } from "./1_Hero/numerical-summary";
+import { NavigationDrawer } from "../navigation/navigation-drawer";
+import { ThemeFloatingButton } from "../theme-floating-button";
 
 export default function HeroSection() {
   return (
@@ -16,8 +18,8 @@ export default function HeroSection() {
       className="relative h-dvh px-12 py-24 overflow-hidden flex justify-center"
     >
       <div className="space-y-12 relative w-full max-w-6xl right-0 h-full flex flex-col justify-between">
-        <div className="flex gap-12 items-start lg:items-center justify-between">
-          <div className="flex gap-6 items-center">
+        <div className="flex gap-6 sm:gap-12 items-center justify-between">
+          <div className="flex gap-4 sm:gap-6 items-center">
             {SocmedItems.map((item, index) => (
               <Link key={index} href={item.url}>
                 <span
@@ -32,13 +34,14 @@ export default function HeroSection() {
               </Link>
             ))}
           </div>
-          <div className="flex flex-col-reverse lg:flex-row gap-4 lg:gap-8 items-end lg:items-center">
+          <div className="hidden sm:flex flex-col-reverse lg:flex-row gap-4 lg:gap-8 items-start sm:items-end lg:items-center">
             <LocalClock />
             <div className="flex gap-2 items-center">
               <DarkModeButton />
               <ThemeSwitcher />
             </div>
           </div>
+          <NavigationDrawer/>
         </div>
 
         <div className="space-y-12 lg:space-y-6">
@@ -68,7 +71,7 @@ export default function HeroSection() {
           >
             <Button
               variant={"outline"}
-              className="px-6 py-4 hover:bg-secondary dark:hover:bg-secondary/90 hover:text-background"
+              className="px-8 py-5 hover:bg-secondary dark:hover:bg-secondary/90 hover:text-background"
             >
               <FileTextIcon /> View My CV
             </Button>
@@ -78,6 +81,7 @@ export default function HeroSection() {
         <span />
       </div>
       <NavigationBar />
+      <ThemeFloatingButton/>
     </section>
   );
 }
