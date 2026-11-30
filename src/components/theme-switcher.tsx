@@ -3,55 +3,24 @@
 import { ChevronDownIcon } from "lucide-react"
 import { Button } from "./ui/button"
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "./ui/dropdown-menu"
-import { useState } from "react";
-
-interface Theme {
-  name: string;
-  value: string;
-};
-
-const themeOptions: Theme[] = [
-  {
-    name: 'Teal',
-    value: '#14B8A6',
-  },
-  {
-    name: 'Blue',
-    value: '#1447e6',
-  },
-  {
-    name: 'Red',
-    value: '#fb2c36',
-  },
-  {
-    name: 'Yellow',
-    value: '#f0b100',
-  },
-  {
-    name: 'Green',
-    value: '#00a63e',
-  },
-  {
-    name: 'Orange',
-    value: '#ff8904',
-  },
-  {
-    name: 'Purple',
-    value: '#ad46ff',
-  },
-];
+import { useEffect, useSyncExternalStore } from "react";
+import { ThemeOption, themeOptions } from "@/lib/theme-colors";
+import { getServerSnapshot, getStoredTheme, setThemeColor, themeSubscribe } from "./theme-utils";
 
 export const ThemeSwitcher = () => {
-  const [selectedColor, setSelectedColor] = useState(themeOptions[0]);
+  const selectedColor = useSyncExternalStore(
+    themeSubscribe,
+    getStoredTheme,
+    getServerSnapshot,
+  );
 
-  const handleChange = (color: typeof themeOptions[number]) => {
-    setSelectedColor(color);
+  useEffect(() => {
+    document.documentElement.style.setProperty("--primary", selectedColor.value);
+  }, [selectedColor.value]);
 
-    document.documentElement.style.setProperty(
-      '--secondary',
-      color.value
-    )
-  }
+  const handleChange = (color: ThemeOption) => {
+    setThemeColor(color);
+  };
 
   return (
     <DropdownMenu>
