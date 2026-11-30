@@ -8,7 +8,7 @@ export const AppFooter = () => {
   return (
     <footer className="px-6 py-2">
       <SectionWrapper sectionClassName="py-4!" divClassName="gap-6!" sectionId="contact">
-        <h2 className="text-heading-2 text-secondary text-center">
+        <h2 className="text-heading-2 text-primary text-center">
           Get in Touch
         </h2>
         <p className="text-body-semibold text-center max-w-lg">
@@ -18,7 +18,7 @@ export const AppFooter = () => {
         <a href={mailtoURL}>
           <Button
             variant={"outline"}
-            className="px-8 py-5 hover:bg-secondary dark:hover:bg-secondary/90 hover:text-background text-body-semibold text-secondary"
+            className="px-8 py-5 dark:border-primary/50 hover:bg-primary dark:hover:bg-primary/90 hover:text-background text-body-semibold text-primary"
           >
             Send me an email
           </Button>
@@ -37,7 +37,7 @@ export const AppFooter = () => {
                 className="flex gap-2"
               >
                 <span
-                  className="block size-6 transition-colors bg-foreground hover:bg-secondary"
+                  className="block size-6 transition-colors bg-foreground hover:bg-primary"
                   style={{
                     maskImage: `url(${item.icons.src})`,
                     maskRepeat: "no-repeat",

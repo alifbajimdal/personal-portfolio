@@ -25,7 +25,7 @@ const NavigationBar = () => {
     <div className={cn("flex justify-center inset-x-0 z-50",
       isScrolled ? "fixed top-4" : "absolute bottom-12"
     )}>
-      <Card className="hidden sm:flex flex-row items-center justify-center gap-6 w-fit px-6 py-3 shadow-lg dark:shadow-secondary dark:shadow-lg/25">
+      <Card className="hidden sm:flex flex-row items-center justify-center gap-6 w-fit px-6 py-3 shadow-lg dark:shadow-primary dark:shadow-lg/25">
         <Link href="#hero">
           <HomeIcon size={20}/>
         </Link>
@@ -48,7 +48,7 @@ const NavigationBar = () => {
                 className={cn(
                   'transition-colors duration-300',
                   isActive
-                    ? 'font-semibold text-secondary'
+                    ? 'font-semibold text-primary'
                     : 'text-muted-foreground hover:text-foreground'
                 )}
               >

@@ -47,12 +47,12 @@ export const NavigationDrawer = () => {
               className={cn(
                 "inline-flex sm:hidden gap-3 transition-all duration-600 ease-in-out",
                 isScrolled && [
-                  "fixed z-30 top-4 right-0 rounded-r-none border-r-0 pl-3 pr-4 shadow-md/20 shadow-secondary",
+                  "fixed z-30 top-6 right-0 rounded-r-none border-r-0 pl-3 pr-4 py-5 shadow-md/20 shadow-primary",
                   "animate-in fade-in slide-in-from-right-4",
                 ],
               )}
             >
-              <MenuIcon />
+              <MenuIcon className="size-6"/>
             </Button>
           }
         />
@@ -77,7 +77,7 @@ export const NavigationDrawer = () => {
                 className={cn(
                   "transition-colors duration-300",
                   isActive
-                    ? "font-semibold text-secondary"
+                    ? "font-semibold text-primary"
                     : "text-muted-foreground hover:text-foreground",
                 )}
               >

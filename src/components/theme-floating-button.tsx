@@ -26,7 +26,7 @@ export const ThemeFloatingButton = () => {
             className={cn(
               "hidden",
               isScrolled && [
-                "sm:flex bg-secondary fixed bottom-14 right-6 rounded-full p-3 z-30 shadow-lg/20 hover:bg-secondary/80 size-fit",
+                "sm:flex fixed bottom-14 right-6 rounded-full p-3 z-30 shadow-lg/20 size-fit",
                 "animate-in fade-in slide-in-from-right-2 duration-600 ease-in-out"
               ]
             )}

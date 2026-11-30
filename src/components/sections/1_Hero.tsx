@@ -23,7 +23,7 @@ export default function HeroSection() {
             {SocmedItems.map((item, index) => (
               <Link key={index} href={item.url}>
                 <span
-                  className="block size-6 transition-colors bg-foreground hover:bg-secondary"
+                  className="block size-6 transition-colors bg-foreground hover:bg-primary"
                   style={{
                     maskImage: `url(${item.icons.src})`,
                     maskRepeat: "no-repeat",
@@ -71,7 +71,7 @@ export default function HeroSection() {
           >
             <Button
               variant={"outline"}
-              className="px-8 py-5 hover:bg-secondary dark:hover:bg-secondary/90 hover:text-background"
+              className="px-8 py-5 dark:border-primary/50 hover:bg-primary dark:hover:bg-primary/90 hover:text-background"
             >
               <FileTextIcon /> View My CV
             </Button>

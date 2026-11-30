@@ -40,7 +40,7 @@ export const SelectedProjectMapper = ({ project }: Props) => {
               ${evenIndex(index) ? "lg:left-0 lg:items-start lg:text-start" : "lg:right-0 lg:items-end lg:text-end"}
             `}
           >
-            <h3 className="text-heading-3 text-secondary max-w-md">
+            <h3 className="text-heading-3 text-primary max-w-md">
               {proj.project_name}
             </h3>
             <Card className="shadow-md">
@@ -75,7 +75,11 @@ export const SelectedProjectMapper = ({ project }: Props) => {
                 href={proj.project_url || undefined}
                 className="bg-transparent"
               >
-                <Button variant={"outline"} disabled={!proj.project_url}>
+                <Button 
+                  variant={"outline"} 
+                  className='dark:border-primary/50'
+                  disabled={!proj.project_url}
+                >
                   Go to website <ArrowUpRightIcon />
                 </Button>
               </a>
