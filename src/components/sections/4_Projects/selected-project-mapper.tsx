@@ -25,7 +25,7 @@ export const SelectedProjectMapper = ({ project }: Props) => {
             ${evenIndex(index) ? "lg:flex-row-reverse" : "lg:flex-row"}
           `}
         >
-          <div className="relative max-w-2xl w-full lg:w-2xl flex-none aspect-5/3 overflow-hidden">
+          <div className="relative max-w-2xl w-full lg:w-2xl flex-none aspect-video overflow-hidden">
             <Image
               src={proj.image_src}
               alt={`project_${index + 1}`}

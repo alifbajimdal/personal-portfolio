@@ -21,7 +21,12 @@ export default function HeroSection() {
         <div className="flex gap-6 sm:gap-12 items-center justify-between">
           <div className="flex gap-4 sm:gap-6 items-center">
             {SocmedItems.map((item, index) => (
-              <Link key={index} href={item.url}>
+              <Link 
+                key={index} 
+                href={item.url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <span
                   className="block size-6 transition-colors bg-foreground hover:bg-primary"
                   style={{
