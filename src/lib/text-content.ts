@@ -1,8 +1,7 @@
 import { Education, Experience, Project } from "./data-types";
-import DalangImage from '@public/assets/nombor_satu_england.jpg'
 import { techFinder } from "./tech-record";
-import { LogoCelerates, LogoRanajaya, LogoUM } from "./icons_import/institution-icons";
-import { EmailLogo, GithubLogo, InstagramLogo, LinkedinLogo, WhatsappLogo } from "./icons_import/socmed-icons";
+import { LogoCelerates, LogoRanajaya, LogoUM, Project_1, Project_2, Project_3 } from "./assets_import/images";
+import { EmailLogo, GithubLogo, InstagramLogo, LinkedinLogo, WhatsappLogo } from "./assets_import/socmed-icons";
 import { mailtoURL } from "./email-template";
 
 export const AboutParagraph = [
@@ -54,7 +53,7 @@ export const ExperienceItems: Experience[] = [
 export const ProjectItems: Project[] = [
   {
     project_name: 'GrabPay EDC Dashboard',
-    image_src: DalangImage,
+    image_src: Project_1,
     summary: [
       'A web-based dashboard for managing EDC product sales, merchant information, and transaction activities.',
       'I contributed to the ongoing development by implementing product and merchant management features, as well as role-based access for Super Admin, Admin, and Merchant accounts.'
@@ -70,7 +69,7 @@ export const ProjectItems: Project[] = [
   },
   {
     project_name: 'Goumroh Dashboard',
-    image_src: DalangImage,
+    image_src: Project_2,
     summary: [
       'A web-based Hajj and Umrah booking platform that allows customers to explore travel packages, place bookings, and track their orders, while providing agents with tools to manage bookings and verify transactions.',
       'I contributed to the project from its initial setup, developing the dashboard layout and implementing key features including package management, booking tracking, authentication, and invoice generation.'
@@ -86,7 +85,7 @@ export const ProjectItems: Project[] = [
   },
   {
     project_name: 'Koperasi Perikanan Mina Jaya Dashboard',
-    image_src: DalangImage,
+    image_src: Project_3,
     summary: [
       'An internal management dashboard designed to streamline cooperative operations, including member records, savings, product management, and transactions.',
       'I contributed to the dashboard development by implementing the application layout, data tables for member and product management, authentication, and password recovery features.'
@@ -101,7 +100,7 @@ export const ProjectItems: Project[] = [
   },
   {
     project_name: 'Data Center Specialists Indonesia Landing Page',
-    image_src: DalangImage,
+    image_src: '',
     summary: [
       'A corporate landing page for a data center cleaning service provider in Indonesia, designed to showcase its services and provide essential company information.',
       'I contributed to the initial UI design in Figma and front-end development, particularly the Our Services section, smooth parallax effects, and responsive layouts.'
@@ -114,7 +113,7 @@ export const ProjectItems: Project[] = [
   },
   {
     project_name: 'VecSys Dashboard',
-    image_src: DalangImage,
+    image_src: '',
     summary: [
       'A web-based management platform for a national mathematics competition, supporting participant registration, competition categories, payment records, and exercises.',
       'I contributed by implementing participant registration forms with region-based selection.'

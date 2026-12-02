@@ -1,5 +1,5 @@
 import { TechType } from "./data-types";
-import{ AxiosIcon, FigmaIcon, NextIcon, ReactIcon, TailwindIcon, TanstackIcon, TypescriptIcon, ViteIcon } from "./icons_import/tech-icons";
+import{ AxiosIcon, FigmaIcon, NextIcon, ReactIcon, TailwindIcon, TanstackIcon, TypescriptIcon, ViteIcon } from "./assets_import/tech-icons";
 
 export const techList = [
   {
