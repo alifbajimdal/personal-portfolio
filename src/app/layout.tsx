@@ -10,8 +10,8 @@ const jakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: 'Portfolio Test',
-  description: "Coming Soon...",
+  title: 'Farras Alif Daffa\' | Portfolio',
+  description: "Frontend Developer specializing in React and modern web technologies. Explore my projects, technical skills, and experience in building responsive and user-friendly web applications.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

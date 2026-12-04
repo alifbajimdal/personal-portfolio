@@ -32,7 +32,7 @@ export const NumericalSummary = () => {
       {summaries.map((item, index) => (
         <div key={index} className="flex gap-6 w-24 md:w-auto">
           <div className="space-y-0.5">
-            <h4 className="text-heading-3 text-secondary">
+            <h4 className="text-heading-3 text-primary">
               {item.value}
             </h4>
             <p className="text-small text-muted-foreground">

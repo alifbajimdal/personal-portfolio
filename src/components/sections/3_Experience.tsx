@@ -7,7 +7,7 @@ import { formatDate } from "@/lib/format-date";
 export const ExperienceSection = () => {
   return (
     <SectionWrapper sectionId="experience">
-      <h2 className="text-heading-2 text-secondary text-center">Experience</h2>
+      <h2 className="text-heading-2 text-primary text-center">Experience</h2>
 
       <div className="w-full max-w-7xl space-y-6">
         {ExperienceItems.map((exp, index) => (

@@ -9,14 +9,14 @@ export const ProjectSection = () => {
 
   return (
     <SectionWrapper sectionId="project">
-      <h2 className="text-heading-2 text-secondary text-center">
+      <h2 className="text-heading-2 text-primary text-center">
         Selected Project
       </h2>
 
       <SelectedProjectMapper project={selectedProj}/>
 
       <div className="flex flex-col gap-8 items-center mt-12">
-        <h3 className="text-heading-3 text-secondary text-center">
+        <h3 className="text-heading-3 text-primary text-center">
           Another Project
         </h3>
         <div className="flex flex-col md:flex-row gap-4 justify-center">

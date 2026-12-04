@@ -8,7 +8,7 @@ export const ProjectCard = ({ data }: { data: Project }) => {
   return (
     <Card className="max-w-md shadow-md">
       <CardContent className="flex flex-col gap-4 justify-between h-full">
-        <h4 className="text-body-semibold text-secondary">
+        <h4 className="text-body-semibold text-primary">
           {data.project_name}
         </h4>
         <div className="text-muted-foreground space-y-4">
@@ -36,7 +36,7 @@ export const ProjectCard = ({ data }: { data: Project }) => {
               target="_blank"
               rel="nooopener noreferrer" 
               href={data.project_url} 
-              className="text-secondary bg-transparent"
+              className="text-primary bg-transparent"
             >
               <Button variant={'ghost'} disabled={!data.project_url}>
                 <ArrowUpRightIcon />
