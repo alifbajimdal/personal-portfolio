@@ -53,7 +53,7 @@ export const AppFooter = () => {
 
       <div className="space-y-2 text-small text-muted-foreground">
         <div className="w-full h-px bg-muted-foreground" />
-        <div className="flex flex-col-reverse lg:flex-row lg:gap-4 justify-between items-center">
+        <div className="flex flex-col-reverse sm:flex-row sm:gap-4 justify-between items-center">
           <h6>@2026.All Rights Reserved</h6>
           <div className="flex gap-1 items-center">
             <h6>Built using React and NextJS</h6>

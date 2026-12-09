@@ -18,9 +18,11 @@ import { Separator } from "../ui/separator";
 import { DarkModeButton } from "../dark-mode-button";
 import { ThemeSwitcher } from "../theme-switcher";
 import LocalClock from "../sections/1_Hero/local-clock";
-import { scrollEffect, sectionEffect } from "./utils";
+import { scrollEffect, scrollToSection, sectionEffect } from "./utils";
+import ProfileIcon from '@public/profile_logo_white.svg'
 
 export const NavigationDrawer = () => {
+  const [open, setOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState("hero");
 
@@ -35,7 +37,11 @@ export const NavigationDrawer = () => {
   }, []);
 
   return (
-    <Drawer swipeDirection="right">
+    <Drawer 
+      open={open}
+      onOpenChange={setOpen}
+      swipeDirection="right"
+    >
       <div
         ref={anchorRef}
         className="flex items-center sm:hidden h-10 w-10 shrink-0"
@@ -60,7 +66,18 @@ export const NavigationDrawer = () => {
 
       <DrawerContent>
         <DrawerHeader>
-          <DrawerTitle className="text-heading-3!">Menu</DrawerTitle>
+          <DrawerTitle className="text-heading-3! flex gap-4 justify-between items-center">
+            <span>Menu</span>
+            <span
+              className="block size-10 transition-colors bg-foreground"
+              style={{
+                maskImage: `url(${ProfileIcon.src})`,
+                maskRepeat: 'no-repeat',
+                maskPosition: 'center',
+                maskSize: 'contain',
+              }}
+            />
+          </DrawerTitle>
         </DrawerHeader>
 
         <div className="flex flex-col gap-4 p-4 text-heading-3 font-normal">
@@ -73,7 +90,12 @@ export const NavigationDrawer = () => {
               <Link
                 key={nav.label}
                 href={nav.url}
-                onClick={() => setActiveSection(targetId)}
+                onClick={(e) => {
+                  e.preventDefault();
+                  setActiveSection(targetId);
+                  setOpen(false);
+                  requestAnimationFrame(() => scrollToSection(nav.url));
+                }}
                 className={cn(
                   "transition-colors duration-300",
                   isActive
