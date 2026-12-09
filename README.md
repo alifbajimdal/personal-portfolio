@@ -32,13 +32,13 @@ A personal portfolio website built to showcase my experience, skills, and projec
 Clone the repository:
 
 ```bash
-git clone https://github.com/alifbajimdal/website-portfolio.git
+git clone https://github.com/alifbajimdal/personal-portfolio.git
 ```
 
 Navigate to the project directory:
 
 ```bash
-cd website-portfolio
+cd personal-portfolio
 ```
 
 Install dependencies:
