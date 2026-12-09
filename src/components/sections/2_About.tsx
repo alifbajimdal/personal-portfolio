@@ -22,6 +22,7 @@ export default function AboutSection() {
           src={ProfilePhoto}
           alt="Profile-Photo"
           fill
+          sizes="(max-width: 768px) 100vw 256px"
           className="border rounded-full object-cover shadow-sm"
         />
       </div>

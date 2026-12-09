@@ -18,7 +18,7 @@ export const EducationSection = () => {
                 alt={`logo_edu_${index}`}
                 width={50}
                 height={50}
-                className="object-cover"
+                className="object-contain h-auto w-auto"
               />
             </span>
 

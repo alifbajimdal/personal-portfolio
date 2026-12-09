@@ -25,11 +25,12 @@ export const SelectedProjectMapper = ({ project }: Props) => {
             ${evenIndex(index) ? "lg:flex-row-reverse" : "lg:flex-row"}
           `}
         >
-          <div className="relative max-w-2xl w-full lg:w-2xl flex-none aspect-video overflow-hidden">
+          <div className="relative max-w-2xl w-full lg:w-2xl flex-none aspect-video overflow-hidden border border-border rounded-lg bg-muted-foreground">
             <Image
               src={proj.image_src}
               alt={`project_${index + 1}`}
               fill
+              sizes="(max-width: 672px) 100vw 672px"
               className="rounded-lg object-cover"
             />
           </div>
@@ -43,7 +44,7 @@ export const SelectedProjectMapper = ({ project }: Props) => {
             <h3 className="text-heading-3 text-primary max-w-md">
               {proj.project_name}
             </h3>
-            <Card className="shadow-md">
+            <Card className="shadow-lg">
               <CardContent className="text-muted-foreground space-y-4">
                 {proj.summary.map((desc, i) => (
                   <p key={i}>
